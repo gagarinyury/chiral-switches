@@ -1,0 +1,22 @@
+enantiomer,enant_applicant,enant_applicant_src,racemate_originator_us,racemate_originator_src,relation,indication_relation,enant_initial_indication,note
+esomeprazole,AstraZeneca LP,✅ письмо NDA 21-153 (OCR),Astra Merck,🔍,originator,same,"healing/maintenance of erosive esophagitis; symptomatic GERD; H. pylori",
+escitalopram,"Forest Laboratories, Inc.",✅ письмо NDA 21-323,"Forest Laboratories, Inc.",✅ письмо NDA 20-822,originator,same,major depressive disorder,
+levocetirizine,"UCB, Inc.",✅ письмо NDA 22-064,UCB (открыватель) / Pfizer (маркетинг в США),🔍,originator,same,allergic rhinitis; chronic idiopathic urticaria,
+levalbuterol,Sepracor Inc.,✅ письмо NDA 20-837,Schering / Glaxo,🔍,third_party,same,bronchospasm (reversible obstructive airway disease),
+levofloxacin,Ortho-McNeil / R.W. Johnson PRI (J&J),🔍 письма нет в Drugs@FDA,Ortho (J&J) по лицензии Daiichi,🔍,originator,same_expanded,bacterial infections (incl. community-acquired pneumonia),лицензиат Daiichi в обоих случаях
+levobupivacaine,Purdue Pharma L.P.,✅ письмо NDA 20-997 (OCR),Sterling-Winthrop (Marcaine),🔍,third_party,same,surgical anesthesia and pain management,разработчик Chiroscience 🔍
+eszopiclone,Sepracor Inc.,✅ письмо NDA 21-476,Rhône-Poulenc (вне США),🔍,third_party,same,insomnia,рацемат в США не одобрен
+esketamine,"Janssen Pharmaceuticals, Inc.",✅ письмо NDA 211243,Parke-Davis (Ketalar),🔍,third_party,new,treatment-resistant depression,рацемат — анестезия
+dexmethylphenidate,Celgene Corporation,✅ письмо NDA 21-278 (OCR),Ciba / Novartis (Ritalin),🔍,licensee_of_originator,same,ADHD,маркетинг Novartis по лицензии Celgene 🔍
+armodafinil,"Cephalon, Inc.",✅ письмо NDA 21-875,"Cephalon, Inc.",✅ письмо NDA 20-717,originator,same,"excessive sleepiness: OSA/HS, narcolepsy, shift work disorder",
+dexlansoprazole,Takeda Global R&D Center,✅ письмо NDA 22-287,TAP (Takeda–Abbott),🔍,originator,same,erosive esophagitis; heartburn with non-erosive GERD,
+arformoterol,Sepracor Inc.,✅ письмо NDA 21-912,Novartis / Schering (Foradil),🔍,third_party,same,bronchoconstriction in COPD (nebulized),
+levomilnacipran,"Forest Laboratories, Inc.",✅ письмо NDA 204168,Cypress Bioscience (Forest — ко-маркетинг 🔍),✅ письмо NDA 22-256,licensee_of_originator,new,major depressive disorder,рацемат в США — фибромиалгия; отсюда 505(u) NCE*
+levoleucovorin,"Spectrum Pharmaceuticals, Inc.",✅ письмо NDA 20-140,Lederle (Wellcovorin/leucovorin),🔍,third_party,same,rescue after high-dose methotrexate in osteosarcoma,
+levobetaxolol,Alcon Universal Ltd,✅ письмо NDA 21-114 (OCR),Alcon (Betoptic),🔍,originator,same,open-angle glaucoma / ocular hypertension,
+levamlodipine,CSPC Ouyi Pharmaceutical,✅ письмо NDA 212895,Pfizer (Norvasc),🔍,third_party,same,hypertension,505(b)(2); в Китае продаётся давно 🔍
+levoketoconazole,Strongbridge Dublin Ltd,✅ письмо NDA 214133,Janssen (Nizoral),🔍,third_party,new,endogenous hypercortisolemia in Cushing's syndrome,рацемат — противогрибковое; 505(u) NCE* + ODE
+cisatracurium,Glaxo Wellcome,🔍 письма нет,Burroughs Wellcome (Tracrium),🔍,originator,same,neuromuscular blockade (adjunct to anesthesia),
+dexrazoxane,Pharmacia,🔍 письма нет,ICRF-159 (вне США),🔍,third_party,new,cardioprotection with doxorubicin,рацемат — противоопухолевый
+dexmedetomidine,Abbott Laboratories,✅ письмо NDA 21-038,Orion (medetomidine — ветеринария),🔍,licensee_of_originator,new,sedation of intubated ICU patients,рацемат только ветеринарный
+dexfenfluramine,Interneuron / Wyeth-Ayerst,🔍,A.H. Robins / Wyeth (Pondimin),🔍,mixed,same,obesity,отозван 1997

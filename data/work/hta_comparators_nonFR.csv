@@ -1,0 +1,51 @@
+country,enantiomer,date,instrument,id,comparator_type,scale,note
+DE,esomeprazole,2004-06-15,Festbetrag,,class_incl_racemate,reference_pricing,группа ИПП с омепразолом
+DE,esomeprazole,2009-10-15,Festbetrag,,class_incl_racemate,reference_pricing,
+DE,esomeprazole,2011-04-14,Festbetrag,,class_incl_racemate,reference_pricing,
+DE,esomeprazole,2003-09-04,BA_Hinweis,,class_incl_racemate,added_benefit,нет доказанных различий между ИПП
+DE,escitalopram,2011-02-17,Festbetrag,,class_incl_racemate,reference_pricing,группа SSRI с циталопрамом
+DE,escitalopram,2015-04-16,Festbetrag,,class_incl_racemate,reference_pricing,"текст: S-энантиомер рацемата циталопрама"
+DE,levocetirizine,2016-02-18,Festbetrag,,class_excl_racemate,reference_pricing,цетиризин в безрецептурных группах
+DE,levocetirizine,2010-05-20,Festbetrag,,none,reference_pricing,левоцетиризина в группе нет
+DE,levofloxacin,2009-10-15,Festbetrag,,class_incl_racemate,reference_pricing,с офлоксацином
+DE,levofloxacin,2014-02-20,Festbetrag,,class_incl_racemate,reference_pricing,
+DE,dexlansoprazole,2015-03-19,Festbetrag,,class_incl_racemate,reference_pricing,"текст: R-энантиомер лансопразола"
+DE,esketamine,2021-08-19,AMNOG35a,added_value_minor,other_drugs,added_benefit,экстренное показание; терапия по усмотрению врача
+DE,esketamine,2021-08-19,AMNOG35a,no_added_value,other_drugs,added_benefit,аугментация литием/кветиапином; кетамин не компаратор
+DE,esketamine,2023-09-21,AMNOG35a,added_value_considerable,other_drugs,added_benefit,аугментация литием/кветиапином; кетамин не компаратор
+DE,dexmedetomidine,2011-08-18,AMNOG35a,,none,added_benefit,освобождён от оценки
+UK,esketamine,2022-12-14,NICE_TA,TA854,other_drugs,cost_effectiveness,
+UK,esketamine,2023-06-06,NICE_TA,TA899,none,cost_effectiveness,прекращена
+UK,esketamine,2020-09-07,SMC,SMC2258,placebo,cost_effectiveness,
+UK,esketamine,2022-11-07,SMC,SMC2539,none,cost_effectiveness,не подавался
+UK,esomeprazole,2004-10-11,SMC,124/04,class_incl_racemate,cost_effectiveness,другие ИПП в/в
+UK,esomeprazole,2006-06-12,SMC,257/06,other_drugs,cost_effectiveness,сравнения с другими ИПП нет
+UK,esomeprazole,2006-06-12,SMC,274/06,other_drugs,cost_effectiveness,H2-блокатор
+UK,esomeprazole,2007-06-11,SMC,368/07,class_incl_racemate,cost_effectiveness,ограничение: после неудачи генерических ИПП
+UK,esomeprazole,2007-12-10,SMC,422/07,class_incl_racemate,cost_effectiveness,другие ИПП дешевле
+UK,esomeprazole,2009-11-09,SMC,578/09,placebo,cost_effectiveness,новое показание (повторное кровотечение)
+UK,esomeprazole,2010-09-13,SMC,639/10,class_incl_racemate,cost_effectiveness,ограничение: после неудачи генерических ИПП
+UK,esomeprazole,2011-11-07,SMC,734/11,other_drugs,cost_effectiveness,комбинация с напроксеном — вне корпуса
+UK,escitalopram,2002-11-08,SMC,17/02,racemate_explicit,cost_effectiveness,"No clear benefits ... over the parent product - citalopram"
+UK,escitalopram,2003-03-07,SMC,17/02 (resubmission),racemate_explicit,cost_effectiveness,принят как экономически оправданный при «no clear benefits» над циталопрамом
+UK,escitalopram,2006-05-08,SMC,253/06,class_excl_racemate,cost_effectiveness,другие SSRI для ГТР 🔍 входит ли циталопрам
+UK,escitalopram,2007-10-08,SMC,406/07,none,cost_effectiveness,
+UK,escitalopram,2008-05-12,SMC,475/08,none,cost_effectiveness,не подавался
+UK,levofloxacin,2016-08-08,SMC,1162/16,other_drugs,cost_effectiveness,ингаляционная форма — вне корпуса
+UK,levofloxacin,2022-11-07,SMC,SMC2511,other_drugs,cost_effectiveness,комбинация — вне корпуса
+UK,dexmedetomidine,2012-06-11,SMC,784/12,other_drugs,cost_effectiveness,пропофол/мидазолам
+UK,dexmedetomidine,2019-02-11,SMC,SMC2161,none,cost_effectiveness,не подавался
+UK,dexrazoxane,2007-05-07,SMC,361/07,none,cost_effectiveness,
+UK,dexrazoxane,2007-11-12,SMC,419/07,none,cost_effectiveness,не подавался
+UK,dexrazoxane,2008-10-13,SMC,361/07 (resubmission),none,cost_effectiveness,
+UK,eszopiclone,2026-04-13,SMC,SMC2922,none,cost_effectiveness,не подавался
+CA,escitalopram,2007-01-24,CDR,,racemate_explicit,cost_effectiveness,компаратор циталопрам — по результатам ИИ-поиска 🔍 (PDF — скан)
+CA,esketamine,2020-12-16,CDR,,placebo,cost_effectiveness,
+CA,levomilnacipran,2016,PMPRB,,class_incl_racemate,price_regulation,🔍 тип компаратора PMPRB не проверен
+UK,esketamine,2019-11-14,AWMSG,3089,none,cost_effectiveness,не оценивался: отсылка к NICE TA854
+UK,esketamine,2021-07-08,AWMSG,3649,none,cost_effectiveness,не оценивался: отсылка к NICE TA899
+UK,esomeprazole,2012-05-01,AWMSG,1185 (advice 0712),none,cost_effectiveness,в/в форма у детей; компаратор не указан
+UK,escitalopram,2006-03-15,AWMSG,136,none,cost_effectiveness,не соответствует критериям оценки
+UK,levofloxacin,2016-11-21,AWMSG,1012 (advice 3016),other_drugs,cost_effectiveness,ингаляционная форма (Quinsair) — вне корпуса; после тобрамицина
+UK,dexmedetomidine,2012-08-13,AWMSG,661 (advice 2312),other_drugs,cost_effectiveness,седация в ОРИТ
+UK,dexmedetomidine,2018-11-08,AWMSG,3949,none,cost_effectiveness,не соответствует критериям оценки

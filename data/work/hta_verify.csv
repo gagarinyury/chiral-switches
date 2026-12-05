@@ -1,0 +1,44 @@
+kind,country,enantiomer,instrument,id,date,verdict_norm,check,result,missing,source_url
+key,DE,esomeprazole,Festbetrag,,2004-06-15,reference_priced_with_racemate,Esomeprazol;Omeprazol;Protonenpumpenhemmer,confirmed,,https://www.g-ba.de/downloads/39-261-133/2004-06-15-AMR-2.pdf
+key,DE,esomeprazole,Festbetrag,,2009-10-15,reference_priced_with_racemate,Esomeprazol;Omeprazol;Levofloxacin;Ofloxacin,confirmed,,https://www.g-ba.de/downloads/39-261-897/2009-10-15-AMR-X-Aktualisierungen.pdf
+key,DE,esomeprazole,Festbetrag,,2011-04-14,reference_priced_with_racemate,Esomeprazol,confirmed,,https://www.g-ba.de/downloads/40-268-1641/2011-04-14_AM-RL-IX_Protonenpumpenhemmer_TrG.pdf
+key,DE,esomeprazole,BA_Hinweis,,2003-09-04,no_added_value,Protonenpumpen,confirmed,,https://www.g-ba.de/downloads/39-261-27/2003-09-04-AMR6.pdf
+key,DE,escitalopram,Festbetrag,,2011-02-17,reference_priced_with_racemate,Escitalopram;Citalopram,confirmed,,https://www.g-ba.de/downloads/39-261-1299/2011-02-17_AM-RL-IX-X_SSRI_BAnz.pdf
+key,DE,escitalopram,Festbetrag,,2015-04-16,reference_priced_with_racemate,Enantiomer;Citalopram,confirmed,,https://www.g-ba.de/downloads/40-268-3197/2015-04-16_AM-RL-IX_SSRI-Gr1St2_TrG.pdf
+key,DE,levocetirizine,Festbetrag,,2016-02-18,reference_priced_with_analogues,Levocetirizin;5A,confirmed,,https://www.g-ba.de/downloads/40-268-3621/2016-02-18_AM-RL-IX-X_H1-Antagonisten_G5AS3_ZD.pdf
+key,DE,levocetirizine,Festbetrag,,2010-05-20,not_assessed,Cetirizin;!Levocetirizin,confirmed,,https://www.g-ba.de/downloads/40-268-1234/2010-05-20-AMR-IX_H1-Antagonisten_ZD.pdf
+key,DE,levofloxacin,Festbetrag,,2009-10-15,reference_priced_with_racemate,Esomeprazol;Omeprazol;Levofloxacin;Ofloxacin,confirmed,,https://www.g-ba.de/downloads/39-261-897/2009-10-15-AMR-X-Aktualisierungen.pdf
+key,DE,levofloxacin,Festbetrag,,2014-02-20,reference_priced_with_racemate,Levofloxacin;Ofloxacin,confirmed,,https://www.g-ba.de/downloads/39-261-1936/2014-02-20_AM-RL-XI-X_Verglgr-13-FBG_BAnz.pdf
+key,DE,dexlansoprazole,Festbetrag,,2015-03-19,reference_priced_with_racemate,Dexlansoprazol;Enantiomer,confirmed,,https://www.g-ba.de/downloads/40-268-3160/2015-03-19_AM-RL-IX_Protonenpumpenhemmer-Gr1St2_TrG.pdf
+key,DE,esketamine,AMNOG35a,,2021-08-19,added_value_minor,geringen Zusatznutzen,confirmed,,https://www.g-ba.de/downloads/39-261-4983/2021-08-19_AM-RL-XII_Esketamin_D-659_BAnz.pdf
+key,DE,esketamine,AMNOG35a,,2021-08-19,no_added_value,nicht belegt,confirmed,,https://www.g-ba.de/downloads/39-261-4982/2021-08-19_AM-RL-XII_Esketamin-TRD_D-658_BAnz.pdf
+key,DE,esketamine,AMNOG35a,,2023-09-21,added_value_considerable,beträchtlichen Zusatznutzen;Lithium,confirmed,,https://www.g-ba.de/downloads/40-268-9779/2023-09-21_AM-RL-XII_Esketamin_D-930_TrG.pdf
+key,DE,dexmedetomidine,AMNOG35a,,2011-08-18,not_assessed,Dexmedetomidin,confirmed,,https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/2/
+key,DE,levobetaxolol,not_found,,,not_assessed,Levofloxacin;Ofloxacin,confirmed,,https://www.g-ba.de/downloads/39-261-1936/2014-02-20_AM-RL-XI-X_Verglgr-13-FBG_BAnz.pdf
+key,UK,esketamine,NICE_TA,TA854,2022-12-14,not_recommended,not recommended,confirmed_manual,"обзорная страница без текста; подтверждено по /chapter/1-Recommendations: «is not recommended, within its marketing authorisation»",https://www.nice.org.uk/guidance/ta854
+key,UK,esketamine,NICE_TA,TA899,2023-06-06,terminated,terminated,confirmed,,https://www.nice.org.uk/guidance/ta899
+key,UK,esketamine,SMC,SMC2258,2020-09-07,recommended,accepted,confirmed,,https://scottishmedicines.org.uk/medicines-advice/esketamine-spravato-full-smc2258/
+key,UK,esketamine,SMC,SMC2539,2022-11-07,not_recommended,not recommended,confirmed,,https://scottishmedicines.org.uk/medicines-advice/esketamine-spravato-non-sub-smc2539/
+key,UK,esomeprazole,SMC,257/06,2006-06-12,not_recommended,no comparisons of esomeprazole with other proton pump inhibitors,confirmed,,https://scottishmedicines.org.uk/medicines-advice/esomeprazole-nexium-fullsubmission-25706/
+key,UK,esomeprazole,SMC,368/07,2007-06-11,restricted,generic,confirmed,,https://scottishmedicines.org.uk/medicines-advice/esomeprazole-20mg-and-40mg-tablets-nexium-fullsubmission-36807/
+key,UK,esomeprazole,SMC,422/07,2007-12-10,recommended,lower cost,confirmed,,https://scottishmedicines.org.uk/medicines-advice/esomeprazole-nexium-fullsubmission-42207/
+key,UK,escitalopram,SMC,17/02,2002-11-08,not_recommended,parent product,confirmed,,https://scottishmedicines.org.uk/medicines-advice/escitalopram-cipralex-fullsubmission-1702/
+key,UK,escitalopram,SMC,17/02 (resubmission),2003-03-07,recommended,citalopram,confirmed,,https://scottishmedicines.org.uk/medicines-advice/escitalopram-cipralex-resubmission-1702/
+key,UK,eszopiclone,SMC,SMC2922,2026-04-13,not_recommended,not recommended,confirmed,,https://scottishmedicines.org.uk/medicines-advice/eszopiclone-lunivia-non-sub-smc2922/
+key,UK,dexmedetomidine,SMC,784/12,2012-06-11,recommended,propofol;midazolam,confirmed,,https://scottishmedicines.org.uk/medicines-advice/dexmedetomidine-hydrochloride-dexdor-fullsubmission-78412/
+key,UK,dexrazoxane,SMC,361/07,2007-05-07,not_recommended,not recommended,confirmed,,https://scottishmedicines.org.uk/medicines-advice/dexrazoxane-20mgml-for-infusion-savene-fullsubmission-36107/
+key,UK,dexrazoxane,SMC,361/07 (resubmission),2008-10-13,not_recommended,not recommended,confirmed,,https://scottishmedicines.org.uk/medicines-advice/dexrazoxane-savene-resubmission-36107/
+key,CA,escitalopram,CDR,,2007-01-24,do_not_list,Cipralex,confirmed_browser,"403 для скрипта; реестр открыт в браузере 05.12.2026: Cipralex, Do not list, Jan 24 2007, SR0064-000",https://www.cda-amc.ca/find-reports?search_api_fulltext=escitalopram
+key,CA,esketamine,CDR,,2020-12-16,do_not_list,Spravato,confirmed_browser,"403 для скрипта; реестр открыт в браузере 05.12.2026: Spravato, Do not reimburse, Dec 16 2020, SR0621-000",https://www.cda-amc.ca/find-reports?search_api_fulltext=esketamine
+key,CA,levomilnacipran,PMPRB,,2016,slight_or_none,FETZIMA,confirmed,,https://www.pmprb-cepmb.gc.ca/view.asp?ccid=1334
+key,CA,dexmedetomidine,PMPRB,,2016,slight_or_none,FETZIMA,confirmed,,https://www.pmprb-cepmb.gc.ca/view.asp?ccid=1334
+random,UK,escitalopram,NICE_TA,,,not_assessed,escitalo,confirmed,,https://www.nice.org.uk/search?q=escitalopram
+random,DE,dexmethylphenidate,not_found,,,not_assessed,dexmethy,consistent_absence,строка утверждает отсутствие; в источнике названия нет — согласуется,https://www.g-ba.de/downloads/39-261-1912/2014-01-23_AM-RL-IX_Standard-Terms-44-FB_BAnz.pdf
+random,UK,armodafinil,not_found,,,not_assessed,armodafi,consistent_absence,строка утверждает отсутствие; в источнике названия нет — согласуется,https://scottishmedicines.org.uk/medicines-advice/?keywords=armodafinil
+random,UK,dexketoprofen,not_found,,,not_assessed,dexketop,confirmed,,https://www.medicines.org.uk/emc/product/159/smpc
+random,UK,dexrazoxane,SMC,419/07,2007-11-12,not_recommended,dexrazox,confirmed,,https://scottishmedicines.org.uk/medicines-advice/dexrazoxane-cardioxane-41907-nonsubmission-41907/
+random,UK,escitalopram,SMC,475/08,2008-05-12,not_recommended,escitalo,confirmed,,https://scottishmedicines.org.uk/medicines-advice/escitalopram-cipralex-nonsubmission-47508/
+random,UK,esomeprazole,AWMSG,1185 (advice 0712),2012-05-01,recommended,esomepra,confirmed,,https://awttc.nhs.wales/accessing-medicines/medicine-recommendations/esomeprazole-nexium/
+random,CA,cisatracurium,not_found,,,,cisatrac,fetch_failed,HTTP 403 (CDA-AMC блокирует скрипт); не проверено,https://www.cda-amc.ca/find-reports?search_api_fulltext=cisatracurium
+random,UK,esomeprazole,SMC,639/10,2010-09-13,restricted,esomepra,confirmed,,https://scottishmedicines.org.uk/medicines-advice/esomeprazole-oral-suspension-nexium-abbreviated-abbreviatedsubmission-63910/
+random,CA,levocetirizine,not_marketed,,,,[],confirmed,,https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=levocetirizine

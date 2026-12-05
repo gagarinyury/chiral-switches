@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Exclusivity Without Added Value: Chiral Switches in the United States and Europe"
+type: dataset
+authors:
+  - family-names: Sharafanovich
+    given-names: Yury
+    affiliation: "Independent researcher, Nice, France"
+    orcid: "https://orcid.org/0009-0005-1518-2067"
+date-released: 2026-12-05
+repository-code: "https://github.com/gagarinyury/chiral-switches"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - pharmaceutical patents
+  - evergreening
+  - product hopping
+  - chiral switch
+  - health technology assessment
+  - reference pricing
+  - Medicaid
+preferred-citation:
+  type: generic
+  title: "Exclusivity Without Added Value: Chiral Switches in the United States and Europe"
+  authors:
+    - family-names: Sharafanovich
+      given-names: Yury
+      orcid: "https://orcid.org/0009-0005-1518-2067"
+  year: 2026
+  url: "https://github.com/gagarinyury/chiral-switches"

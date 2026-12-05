@@ -1,0 +1,7 @@
+pair,racemate_generic_launch,enant_generic_launch,enant_share_at_racemate_generic_launch,launch_quarter_unreliable,peak_enant_share_any,peak_quarter_any,peak_enant_share_in_extra_years,peak_quarter_in_extra_years,overspend_per_rx_usd,overspend_per_unit_usd,overspend_per_unit_incl_otc_usd,overspend_per_unit_net_min_basic_rebate_usd,overspend_per_unit_net_oig47_usd,enant_spend_2001_2011_total_usd,enant_spend_2001_2011_medicaid_usd
+esomeprazole/omeprazole,2002Q4,2015Q1,0.413,False,0.678,2006Q1,0.678,2006Q1,3208530212,3367594071,3363292257,2681548111,1578549842,4130891804,3203290882
+escitalopram/citalopram,2004Q4,2012Q1,0.735,False,0.757,2005Q2,0.757,2005Q2,1228364966,1249749842,1249749842,1016580484,606333272,2392482979,1566973309
+levocetirizine/cetirizine,2008Q1,2010Q4,0.053,False,0.075,2008Q2,0.075,2008Q2,18347837,20773984,20773984,16885802,10238997,35662872,34350830
+levofloxacin/ofloxacin,2003Q3,2011Q2,0.844,False,0.884,2003Q4,0.884,2003Q4,294536872,258971671,258971671,208020293,84673371,1050624079,517599581
+armodafinil/modafinil,2012Q2,2016Q2,0.329,False,0.367,2014Q4,0.367,2014Q4,-20735624,-3335313,-3335313,-9835775,-26244080,17077898,16486439
+dexlansoprazole/lansoprazole,2009Q4,2022Q1,0.029,False,0.323,2024Q3,0.316,2013Q1,423265890,469960680,470092232,346865792,199690498,94682988,93895248

@@ -1,0 +1,30 @@
+group,enantiomer,racemate,fda_racemate_nda,fda_racemate_current_brands,fda_enant_nda,fda_enant_current_brands,fda_enant_app,fda_racemate_first_anda,fda_enant_first_anda,enant_nda_minus_racemate_generic_y,generic_gap_y,fr_racemate,fr_enant,has_asmr_enant,eu_central,note
+core,esomeprazole,omeprazole,1989-09-14,PRILOSEC,2001-02-20,NEXIUM,NDA021153,2002-11-01,2013-03-18,-1.7,+10.4,MOPRAL 1987-04-15,INEXIUM 2000-09-12,V (реоценка 2009-03-18),EMA центр. только OTC 2013-08-26 (Nexium Control); Rx — MRP,
+core,escitalopram,citalopram,1998-07-17,CELEXA,2002-08-14,LEXAPRO,NDA021323,2004-10-28,2007-07-31,-2.2,+2.8,SEROPRAM 1994-12-26,SEROPLEX 2002-08-21,V (2008-03-19; 2013-06-12),,
+core,levocetirizine,cetirizine,1995-12-08,ZYRTEC ALLERGY; ZYRTEC HIVES,2007-05-25,XYZAL,NDA022064,2007-12-27,2010-11-26,-0.6,+2.9,ZYRTEC ≤1996-11-14 🔍,,,,
+core,levalbuterol,albuterol,1981-05-01,PROVENTIL,1999-03-25,XOPENEX,NDA020837,1989-01-30,2008-04-09,+10.1,+19.2,,,,,
+core,levofloxacin,ofloxacin,1990-12-28,FLOXIN,1996-12-20,LEVAQUIN,NDA020634,2002-01-16,2010-12-20,-5.1,+8.9,OFLOCET 1986-07-30,TAVANIC 1998-12-30,"V (2003, 2006, 2009)",EMA центр. только ингал. 2015-03-25 (Quinsair); Rx — MRP,
+core,levobupivacaine,bupivacaine,1972-10-03,MARCAINE HYDROCHLORIDE; MARCAINE HYDROCHLORIDE PRESERVATIVE FREE,1999-08-05,CHIROCAINE,NDA020997,1986-05-21,,+13.2,,,,,,
+racemate_outside_US,eszopiclone,zopiclone,,,2004-12-15,LUNESTA,NDA021476,,2011-05-23,,,IMOVANE 1984-12-10,,,EMA: заявка отозвана 2009-05-13 (Lunivia),racemate not US
+core,esketamine,ketamine,1970-02-19,KETALAR,2019-03-05,SPRAVATO,NDA211243,1996-03-22,,+23.0,,,SPRAVATO 2019-12-18,V (2020-06-24; 2024-07-17),EMA центр. 2019-12-18 (Spravato),
+core,dexmethylphenidate,methylphenidate,1955-12-05,RITALIN,2001-11-13,FOCALIN,NDA021278,1977-12-23,2007-01-29,+23.9,+29.1,"RITALINE 1995-07-31 🔍 (дата CIS, не первая)",,,,
+core,armodafinil,modafinil,1998-12-24,PROVIGIL,2007-06-15,NUVIGIL,NDA021875,2012-07-16,2012-06-01,-5.1,-0.1,MODIODAL 1992-06-24,,,,
+core,dexlansoprazole,lansoprazole,1995-05-10,PREVACID,2009-01-30,DEXILANT,NDA022287,2009-11-10,2017-04-19,-0.8,+7.4,LANZOR 1990-12-11,,,,
+core,arformoterol,formoterol,2001-02-16,FORADIL,2006-10-06,BROVANA,NDA021912,2021-06-22,2021-06-22,-14.7,+0.0,FORADIL 1994-07-22,,,,
+core,levomilnacipran,milnacipran,2009-01-14,SAVELLA,2013-07-25,FETZIMA,NDA204168,2016-01-27,2019-02-04,-2.5,+3.0,,,,,
+core,levoleucovorin,leucovorin,1952-06-20,LEUCOVORIN CALCIUM,2008-03-07,FUSILEV,NDA020140,1987-01-02,2015-03-09,+21.2,+28.2,,ELVORINE 1997-07-09,V (2006-03-29),,
+core,levobetaxolol,betaxolol,1985-08-30,BETOPTIC,2000-02-23,BETAXON,NDA021114,1999-10-22,,+0.3,,,,,,
+core,levamlodipine,amlodipine,1992-07-31,NORVASC,2019-12-19,CONJUPRI,NDA212895,2005-10-03,,+14.2,,AMLOR 1990-08-21,,,,
+core,levoketoconazole,ketoconazole,1981-06-12,NIZORAL,2021-12-30,RECORLEV,NDA214133,1999-06-15,,+22.5,,,,,,
+core,dexfenfluramine,fenfluramine,2020-06-25,FINTEPLA,,,,,,,,,,,,
+core,cisatracurium,atracurium,1983-11-23,TRACRIUM; TRACRIUM PRESERVATIVE FREE,1995-12-15,NIMBEX; NIMBEX PRESERVATIVE FREE,NDA020551,1996-12-23,2012-02-03,-1.0,+15.1,TRACRIUM 1986-05-21,NIMBEX 1996-04-30,,,single stereoisomer of 10-isomer mixture
+racemate_outside_US,dexrazoxane,razoxane,,,1995-05-26,ZINECARD,NDA020212,,2004-09-28,,,,CARDIOXANE / SAVENE 1995-10-09 / 2006-07-28,"SAVENE: III (2007-03-14, новое показание)",EMA центр. 2006-07-27 (Savene),racemate not US
+racemate_outside_US,dexmedetomidine,medetomidine,,,1999-12-17,PRECEDEX,NDA021038,,2014-08-18,,,,DEXDOR 2011-09-16,V (2012-11-21),EMA центр. 2011-09-15 (Dexdor),racemate veterinary only
+historic_exclude,dextroamphetamine,amphetamine,2016-01-27,ADZENYS XR-ODT,1976-08-02,DEXEDRINE SPANSULE,NDA017078,1976-02-26,1975-05-29,+0.4,-0.7,,,,,historic
+historic_exclude,levonorgestrel,norgestrel,1973-10-23,OPILL,1990-12-10,NORPLANT,NDA019897,,2009-06-24,,,,,,,historic
+historic_exclude,dexchlorpheniramine,chlorpheniramine,1949-07-13,CHLOR-TRIMETON,,,,1972-05-09,1981-07-14,,+9.2,,,,,historic
+EU_only,dexibuprofen,ibuprofen,1974-09-19,MOTRIN,,,,1985-02-08,,,,,,,,EU national only
+EU_only,dexketoprofen,ketoprofen,1986-01-09,ORUDIS,,,,1992-12-22,,,,PROFENID ≤1988-12-28 🔍,KETESSE 1998-03-09,,,EU national only
+EU_only,levosulpiride,sulpiride,,,,,,,,,,,,,,EU national only
+EU_only,levodropropizine,dropropizine,,,,,,,,,,,,,,EU national only
+EU_only,levomethadone,methadone,1947-08-13,DOLOPHINE HYDROCHLORIDE,,,,1981-05-22,,,,,,,,EU national only
